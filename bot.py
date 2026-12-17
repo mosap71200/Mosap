@@ -17,7 +17,7 @@ logging.basicConfig(
 )
 
 # الإعدادات الأساسية
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '9066816204:AAHxSk-3KWzzklYrOwP6xWZS4X4jkiQqTCs')
+BOT_TOKEN = os.environ.get('BOT_TOKEN', '8438605530:AAGvIbiMJS-WJYRf6hozXNKtZHWGksBS8HI')
 ADMIN_ID = 8419807374
 PORT = int(os.environ.get('PORT', 8080))
 
